@@ -20,7 +20,8 @@ public interface IZammadClient
         ITicketPriorityService,
         ITicketService,
         ITicketStateService,
-        IUserService;
+        IUserService,
+        IKnowledgeBaseAnswersService;
 
 public sealed partial class ZammadClient : IZammadClient
 {

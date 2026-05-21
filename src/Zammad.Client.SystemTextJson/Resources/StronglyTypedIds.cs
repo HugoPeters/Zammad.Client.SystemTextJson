@@ -60,3 +60,30 @@ public partial struct ChecklistId;
 
 [StronglyTypedId]
 public partial struct TimeAccountingId;
+
+[StronglyTypedId]
+public partial struct KnowledgeBaseId;
+
+[StronglyTypedId]
+public partial struct KnowledgeBaseTranslationId;
+
+[StronglyTypedId]
+public partial struct KnowledgeBaseLocaleId;
+
+[StronglyTypedId]
+public partial struct KnowledgeBaseCategoryId;
+
+[StronglyTypedId]
+public partial struct KnowledgeBaseCategoryTranslationId;
+
+[StronglyTypedId]
+public partial struct KnowledgeBaseAnswerId;
+
+[StronglyTypedId]
+public partial struct KnowledgeBaseAnswerTranslationId;
+
+[StronglyTypedId]
+public partial struct KnowledgeBaseAnswerTranslationContentId;
+
+[StronglyTypedId]
+public partial struct SystemLocaleId;
